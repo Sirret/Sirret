@@ -6,8 +6,7 @@
 
 I mostly build stuff when I'm bored. Sometimes it turns into something useful, like the study app I made because I didn't feel like paying for Quizlet or Anki.
 
-`Computer Science, University of The Gambia` · `TypeScript` · `JavaScript` · `Astro` · `Open to opportunities`
-
+`Computer Science` · `TypeScript` · `JavaScript` · `Astro` ·
 <br>
 
 <img src="assets/heading-made.svg" width="100%" alt="Things I've made">
